@@ -41,6 +41,7 @@ These are Godot 4.7 web exports (single-threaded WebGL 2) in `wwwroot/godot`, ea
 - **Ember Rush**: Momentum platformer: race an orange fox through Sunbreak Coast's hills, springs and drones.
 - **Duskbound**: Cinematic platformer through three palace chambers, with ledge catches, traps and sword duels.
 - **Nullpoint Arena**: 3D arena shooter against three bots on a multi-level reactor map, with plasma, rocket and rail weapons, jump pads and three bot skill levels.
+- **Character Composer**: 3D character creator with live body, face, hair and outfit sliders, presets and 28+ hairstyles. Its data pack is 250 MB, over GitHub's 100 MB file limit, so only its icon is here and the page frames the copy on games.impesoft.com.
 
 These games are kept in step with the arcade on impesoft.com (`Home.Impesoft`), which serves the same `godot` folder.
 

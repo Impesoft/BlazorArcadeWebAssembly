@@ -1,0 +1,18 @@
+@page "/CharacterComposer"
+@namespace BlazorArcade.Pages
+
+@*
+    A Godot web build like the other games, but its 250 MB data pack is over GitHub's 100 MB file
+    limit, so the page frames the copy on impesoft.com (Home.Impesoft serves the same godot folder).
+*@
+<GodotGame Slug="charactercomposer" Title="Character Composer" Controls="Controls"
+           Src="https://games.impesoft.com/godot/charactercomposer/index.html" />
+
+@code {
+    private static readonly (string, string)[] Controls =
+    [
+        ("Sliders and buttons", "Shape the character"),
+        ("Drag / left and right arrows", "Turn the character"),
+        ("Mouse wheel", "Zoom in on the face"),
+    ];
+}

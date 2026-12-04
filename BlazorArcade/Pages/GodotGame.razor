@@ -19,7 +19,7 @@
 
 <div class="gd-container">
     <div class="gd-frame">
-        <iframe id="gd-frame" src="/godot/@Slug/index.html" title="@Title" allow="fullscreen; autoplay; gamepad"></iframe>
+        <iframe id="gd-frame" src="@(Src ?? $"/godot/{Slug}/index.html")" title="@Title" allow="fullscreen; autoplay; gamepad"></iframe>
     </div>
 
     <p class="gd-keyboard-note">@Title is made for a keyboard; it's best played on a computer.</p>
@@ -41,6 +41,12 @@
     [Parameter, EditorRequired] public string Slug { get; set; } = "";
 
     [Parameter, EditorRequired] public string Title { get; set; } = "";
+
+    /// <summary>
+    /// Where the game's page is, when it isn't in wwwroot/godot: a game whose data pack is too big
+    /// for GitHub (over 100 MB a file) is played from impesoft.com instead.
+    /// </summary>
+    [Parameter] public string? Src { get; set; }
 
     /// <summary>What to press, and what it does.</summary>
     [Parameter] public (string Keys, string Action)[] Controls { get; set; } = [];
