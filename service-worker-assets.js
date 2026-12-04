@@ -1,5 +1,5 @@
 self.assetsManifest = {
-  "version": "SEOc/ktf",
+  "version": "xTAnTPQs",
   "assets": [
     {
       "hash": "sha256-Dn+Tis11lMZaO9cttN3GnwyraklrOd466H730gWfGTo=",
@@ -18,12 +18,12 @@ self.assetsManifest = {
       "url": "_content/Toolbelt.Blazor.PWA.Updater/Toolbelt.Blazor.PWA.Updater.2drl8nn3fe.bundle.scp.css"
     },
     {
-      "hash": "sha256-DAkEIw6tHwkeaQOFjs+x+lQ0juE3CNRCfWkfGpGclXs=",
-      "url": "_framework/BlazorArcade.8pc7plqw7i.wasm"
+      "hash": "sha256-t9rbA1XK4QQTARhfi/uiHEVZo7kZWsZcowsnKUe9vo4=",
+      "url": "_framework/BlazorArcade.3x5bc3ztcm.wasm"
     },
     {
-      "hash": "sha256-IlffLacT8EolFSh0gTtOAmpP2Ejlv0gDOfZVLgIKZhw=",
-      "url": "_framework/BlazorArcade.Shared.2cvamh2r0c.wasm"
+      "hash": "sha256-XjaO4hXelZXDhCmrgeoW7daq+X1l3rsuK+9DqV0KdL0=",
+      "url": "_framework/BlazorArcade.Shared.6n64zzqbpn.wasm"
     },
     {
       "hash": "sha256-h5dswxgcv3htHnD3+CJjR8xh0Lvkyv3SKLqZ1ygQ294=",
@@ -282,7 +282,7 @@ self.assetsManifest = {
       "url": "_framework/blazor.webassembly.js"
     },
     {
-      "hash": "sha256-qjl2vt+LUCcUSeW6nZjJ9oilEHSYAMzMPbU0rkY/+4E=",
+      "hash": "sha256-JivlrxvhLAovQUBHzFRnyBVOIURx9/bkd8Uz0rlwI3A=",
       "url": "_framework/dotnet.js"
     },
     {
@@ -336,6 +336,10 @@ self.assetsManifest = {
     {
       "hash": "sha256-WWa7ljV4098W+T+G66gxGICsaGDVa5P43SJH19a/3rk=",
       "url": "favicon.ico"
+    },
+    {
+      "hash": "sha256-tD7UBWHdN89Z4yO77L63DO2wjLiAgaBFCf9OEzlzohc=",
+      "url": "godot/charactercomposer/index.icon.png"
     },
     {
       "hash": "sha256-d3xtx2xNZNJEHXiGZ1Q76ss4jv8wezF/arUHI5DlB1k=",
